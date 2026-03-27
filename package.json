@@ -1,0 +1,22 @@
+{
+  "name": "lark-download",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lark viewer capture CLI for high-resolution page images and PDF export.",
+  "bin": {
+    "capture-lark": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.53.0",
+    "pngjs": "^7.0.0"
+  }
+}
